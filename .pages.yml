@@ -16,19 +16,19 @@ collections:
         default: capitulo
         hidden: true
       - name: slug
-        label: Nombre del enlace (sin espacios ni tildes, ej. escalera-al-cielo-cap-5)
+        label: Nombre del enlace (sin espacios ni tildes)
         type: string
         required: true
       - name: titulo_seo
-        label: Título SEO (pestaña del navegador)
+        label: Título SEO
         type: string
         required: true
       - name: descripcion_seo
-        label: Meta descripción (para Google)
+        label: Meta descripción
         type: text
         required: true
       - name: titulo_h1
-        label: Título principal del capítulo (H1)
+        label: Título principal (H1)
         type: string
         required: true
       - name: portada_url
@@ -40,28 +40,14 @@ collections:
         type: string
         required: true
       - name: video_src
-        label: Enlace del reproductor (solo la URL que va dentro del src del iframe)
+        label: URL del iframe del video
         type: string
         required: true
-      - name: url_anterior
-        label: Enlace capítulo anterior (opcional)
-        type: string
-      - name: texto_anterior
-        label: Texto botón anterior
-        type: string
-        default: "&larr; Anterior"
       - name: url_lista
         label: Enlace a la lista del drama
         type: string
         required: true
-      - name: url_siguiente
-        label: Enlace capítulo siguiente (opcional)
-        type: string
-      - name: texto_siguiente
-        label: Texto botón siguiente
-        type: string
-        default: "Siguiente &rarr;"
       - name: body
-        label: Análisis y sinopsis del capítulo
+        label: Análisis y sinopsis
         type: rich-text
         required: true
