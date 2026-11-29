@@ -3,7 +3,7 @@ media:
   output: /images
 
 collections:
-  capitulos:
+  - name: capitulos
     label: Capítulos de Dramas
     path: _capitulos
     filename: "{fields.slug}.md"
