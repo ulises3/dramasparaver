@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.titulo_seo }}</title>
+    <meta name="description" content="{{ page.descripcion_seo }}">
+    <link rel="stylesheet" href="{{ site.baseurl }}/style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="menu-toggle" onclick="toggleMenu()">&#9776;</div>
+            <a href="{{ site.baseurl }}/index.html" class="logo" style="text-decoration: none;">Dramas Para Ver</a>
+            <div class="nav-links" id="navLinks">
+                <a href="{{ site.baseurl }}/index.html">Inicio</a>
+                <a href="{{ site.baseurl }}/dramas-sinopsis.html">Todos los dramas</a>
+                <a href="{{ site.baseurl }}/articulos.html">Artículos</a>
+                <a href="{{ site.baseurl }}/privacidad.html">Política de privacidad</a>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        function toggleMenu() {
+            var links = document.getElementById("navLinks");
+            links.classList.toggle("active");
+        }
+    </script>
+
+    <div class="container">
+        <h1>{{ page.titulo_h1 }}</h1>
+
+        <div class="ad-container ad-top">
+            <span class="ad-label">Publicidad</span>
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : '28ea1e8bfb954e84af148468a2d3c686',
+                    'format' : 'iframe',
+                    'height' : 250,
+                    'width' : 300,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="https://fundingfashioned.com/28ea1e8bfb954e84af148468a2d3c686/invoke.js"></script>
+        </div>
+
+        <div class="post-image">
+            <img src="{{ page.portada_url }}" alt="{{ page.portada_alt }}">
+        </div>
+
+        <div class="post-text">
+            {{ content }}
+        </div>
+
+        <div class="video-container">
+            <iframe width="560" height="315" src="{{ page.video_src }}" frameborder="0" allow="autoplay" allowfullscreen></iframe>
+        </div>
+
+        <div class="navegacion-capitulos">
+            {% if page.url_anterior and page.url_anterior != "" %}
+                <a href="{{ page.url_anterior }}" class="btn-nav">{{ page.texto_anterior }}</a>
+            {% endif %}
+            <a href="{{ page.url_lista }}" class="btn-nav">Lista de Capítulos</a>
+            {% if page.url_siguiente and page.url_siguiente != "" %}
+                <a href="{{ page.url_siguiente }}" class="btn-nav">{{ page.texto_siguiente }}</a>
+            {% endif %}
+        </div>
+
+        <div class="ad-container ad-top">
+            <span class="ad-label">Publicidad</span>
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : '28ea1e8bfb954e84af148468a2d3c686',
+                    'format' : 'iframe',
+                    'height' : 250,
+                    'width' : 300,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="https://fundingfashioned.com/28ea1e8bfb954e84af148468a2d3c686/invoke.js"></script>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 DramasParaVer. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
