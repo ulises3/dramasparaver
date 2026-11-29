@@ -1,0 +1,7 @@
+baseurl: "/dramasparaver"
+url: "https://ulises3.github.io"
+
+collections:
+  capitulos:
+    output: true
+    permalink: /:name.html
