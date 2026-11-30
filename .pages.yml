@@ -1,9 +1,9 @@
+media:
+  input: images
+  output: /images
+
 collections:
   - name: capitulos
     label: Capitulos
     path: _capitulos
     type: collection
-
-    media:
-  input: images
-  output: /images
