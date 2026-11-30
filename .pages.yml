@@ -2,38 +2,51 @@ media:
   input: images
   output: /images
 
-collections:
+content:
   - name: capitulos
-    label: Capitulos
+    label: Capítulos de Dramas
     path: _capitulos
     type: collection
+    filename: "{fields.slug}.md"
     fields:
       - name: layout
         label: Plantilla
         type: string
         default: capitulo
         hidden: true
+      - name: slug
+        label: Enlace corto (ej. escalera-al-cielo-cap-1)
+        type: string
+        required: true
       - name: titulo_seo
-        label: Titulo SEO
+        label: Título SEO
         type: string
+        required: true
       - name: descripcion_seo
-        label: Descripcion SEO
-        type: string
+        label: Descripción SEO
+        type: text
       - name: titulo_h1
-        label: Titulo principal
+        label: Título principal (H1)
         type: string
+        required: true
       - name: portada_url
-        label: URL portada
+        label: URL de portada
         type: string
       - name: portada_alt
         label: Texto alternativo portada
         type: string
       - name: video_src
-        label: URL del video
+        label: URL del video (src del iframe)
+        type: string
+      - name: url_anterior
+        label: Enlace anterior
         type: string
       - name: url_lista
-        label: Enlace lista
+        label: Enlace lista del drama
+        type: string
+      - name: url_siguiente
+        label: Enlace siguiente
         type: string
       - name: body
-        label: Contenido
+        label: Sinopsis y contenido
         type: rich-text
