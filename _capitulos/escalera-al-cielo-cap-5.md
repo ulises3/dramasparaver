@@ -1,6 +1,6 @@
 ---
 layout: capitulo
-slug: escalera-al-cielo-cap-5
+slug: escalera-al-cielo-capitulo-5
 titulo_seo: Escalera al Cielo Capítulo 5 en Español Resumen y video - Ver Online
 descripcion_seo: >-
   Mira el capítulo 5 de Escalera al Cielo en audio español. Resumen, momentos
