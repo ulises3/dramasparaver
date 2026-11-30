@@ -7,3 +7,33 @@ collections:
     label: Capitulos
     path: _capitulos
     type: collection
+    fields:
+      - name: layout
+        label: Plantilla
+        type: string
+        default: capitulo
+        hidden: true
+      - name: titulo_seo
+        label: Titulo SEO
+        type: string
+      - name: descripcion_seo
+        label: Descripcion SEO
+        type: string
+      - name: titulo_h1
+        label: Titulo principal
+        type: string
+      - name: portada_url
+        label: URL portada
+        type: string
+      - name: portada_alt
+        label: Texto alternativo portada
+        type: string
+      - name: video_src
+        label: URL del video
+        type: string
+      - name: url_lista
+        label: Enlace lista
+        type: string
+      - name: body
+        label: Contenido
+        type: rich-text
