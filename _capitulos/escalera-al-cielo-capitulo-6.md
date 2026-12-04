@@ -7,7 +7,7 @@ descripcion_seo: >-
   significado, el capítulo 6 acelera el conflicto de la historia
 titulo_h1: Escalera al Cielo - Capítulo 6
 portada_url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-GVmcyT0FyL4Ld1A6joIo-VnqnSX-aBAxkWShQ8pKA16_NJo_E0qMC9ohV6EOXSz5c42A5y2sn954AAAJyZSOByLnkgF_JMCdHeaP_gXOzIf7cUTKnNpJsYCfvjvPbP3UzpSc0sxjlo/w640-h368-rw/escalera-al-cielo-cap-6.jpg
-video_src: https://ok.ru/video/2776130521749
+video_src: //ok.ru/videoembed/2776130521749?nochat=1
 url_anterior: https://ulises3.github.io/dramasparaver/escalera-al-cielo-cap-5.html
 url_lista: https://ulises3.github.io/dramasparaver/escalera-al-cielo.html
 url_siguiente: "#"
