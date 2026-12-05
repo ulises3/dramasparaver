@@ -10,7 +10,7 @@ portada_url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha-GVmcy
 video_src: //ok.ru/videoembed/2776130521749?nochat=1
 url_anterior: https://ulises3.github.io/dramasparaver/escalera-al-cielo-cap-5.html
 url_lista: https://ulises3.github.io/dramasparaver/escalera-al-cielo.html
-url_siguiente: "#"
+url_siguiente: https://ulises3.github.io/dramasparaver/escalera-al-cielo-capitulo-7.html
 ---
 <h2>Capítulo 6 – Análisis</h2>
 
