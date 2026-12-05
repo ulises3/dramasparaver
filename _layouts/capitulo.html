@@ -58,13 +58,19 @@
             <iframe width="560" height="315" src="{{ page.video_src }}" frameborder="0" allow="autoplay" allowfullscreen></iframe>
         </div>
 
-        <div class="navegacion-capitulos">
+      <div class="navegacion-capitulos">
             {% if page.url_anterior and page.url_anterior != "" %}
-                <a href="{{ page.url_anterior }}" class="btn-nav">{{ page.texto_anterior }}</a>
+                <a href="{{ page.url_anterior }}" class="btn-nav">&laquo; Anterior</a>
+            {% else %}
+                <span class="btn-nav" style="visibility: hidden;">&laquo; Anterior</span>
             {% endif %}
+
             <a href="{{ page.url_lista }}" class="btn-nav">Lista de Capítulos</a>
+
             {% if page.url_siguiente and page.url_siguiente != "" %}
-                <a href="{{ page.url_siguiente }}" class="btn-nav">{{ page.texto_siguiente }}</a>
+                <a href="{{ page.url_siguiente }}" class="btn-nav">Siguiente &raquo;</a>
+            {% else %}
+                <span class="btn-nav" style="visibility: hidden;">Siguiente &raquo;</span>
             {% endif %}
         </div>
 
