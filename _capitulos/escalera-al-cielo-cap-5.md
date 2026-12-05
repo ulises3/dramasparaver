@@ -8,7 +8,9 @@ descripcion_seo: >-
 titulo_h1: Escalera al Cielo - Capítulo 5
 portada_url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9lEacV3VGo9IMz1nShBa0vZNG1A86GXARwMnZ4CUUNTCzQEf-1DrC5684ORLOhURQDNVbjoWaxp5h-T-2eAYpbBR7xmy1isPBUzdcGk76OxDR01vAdfF1coREe9uZNU5kO7Ay3m6ycoM/w640-h386-rw/escalera-al-cielo-cap-5.jpg
 portada_alt: Escena principal de Escalera al Cielo capítulo 5
+url_anterior: https://ulises3.github.io/dramasparaver/escalera-al-cielo-capitulo-4.html
 url_lista: escalera-al-cielo.html
+url_siguiente: https://ulises3.github.io/dramasparaver/escalera-al-cielo-capitulo-6.html
 ---
 Song-joo ve a Jung-suh y el corazón se le sale del pecho. La sigue sin pensarlo, pero ella lo evita, se sube a un bus y él corre como un loco para alcanzarla. Por poco lo logra, pero la gente se agolpa en la puerta y termina aislándolo, separándolo de ella entre empujones y bocinas.
 
