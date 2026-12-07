@@ -7,6 +7,7 @@ descripcion_seo: >-
   marcan el punto de quiebre del capítulo 10.
 titulo_h1: Escalera al Cielo - Capítulo 10
 portada_url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzfHqmme9iFkcZR0AaMhmFHJ8nSAvnBTrjTd0UPipu_ic-XqiDnwgtsE81-sE5tocQ9kFKolQFzIvhJKsbIdVRrD0C36OhXZ0siOz55pm9f_qUsmyQSEaiIzs9jcpZZr04LYqxMpNrDp0/s640-rw/escalera-al-cielo-cap-10.jpg
+video_src: //ok.ru/videoembed/2483886623381?nochat=1
 url_anterior: https://ulises3.github.io/dramasparaver/escalera-al-cielo-capitulo-9.html
 url_lista: https://ulises3.github.io/dramasparaver/escalera-al-cielo.html
 url_siguiente: https://ulises3.github.io/dramasparaver/escalera-al-cielo-capitulo-11.html
