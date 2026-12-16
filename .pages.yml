@@ -50,3 +50,75 @@ content:
       - name: body
         label: Sinopsis y contenido
         type: rich-text
+
+  - name: paginas_pilar
+    label: Páginas Pilar (Series)
+    path: _pilar
+    type: collection
+    filename: "{fields.slug}.md"
+    fields:
+      - name: layout
+        label: Plantilla
+        type: string
+        default: pilar
+        hidden: true
+      - name: slug
+        label: Enlace corto (ej. escalera-al-cielo)
+        type: string
+        required: true
+      - name: titulo_seo
+        label: Título SEO
+        type: string
+        required: true
+      - name: descripcion_seo
+        label: Descripción SEO
+        type: text
+      - name: titulo_h1
+        label: Título principal (H1)
+        type: string
+        required: true
+      - name: portada_url
+        label: URL de portada
+        type: string
+      - name: portada_alt
+        label: Texto alternativo portada
+        type: string
+      - name: body
+        label: Sinopsis y lista de capítulos
+        type: rich-text
+
+  - name: articulos
+    label: Artículos y Reseñas
+    path: _posts
+    type: collection
+    filename: "{year}-{month}-{day}-{fields.slug}.md"
+    fields:
+      - name: layout
+        label: Plantilla
+        type: string
+        default: post
+        hidden: true
+      - name: slug
+        label: Enlace corto (ej. mejores-doramas-tristes)
+        type: string
+        required: true
+      - name: titulo_seo
+        label: Título SEO
+        type: string
+        required: true
+      - name: descripcion_seo
+        label: Descripción SEO
+        type: text
+      - name: titulo_h1
+        label: Título principal (H1)
+        type: string
+        required: true
+      - name: portada_url
+        label: URL de imagen destacada
+        type: string
+      - name: portada_alt
+        label: Texto alternativo de imagen
+        type: string
+      - name: body
+        label: Contenido del artículo
+        type: rich-text
